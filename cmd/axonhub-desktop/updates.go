@@ -103,7 +103,7 @@ func (s *shell) refreshTrayMenu() {
 	s.tray.SetMenu(s.trayMenu())
 }
 
-func trayMenuStays() bool { return runtime.GOOS == "linux" }
+func trayMenuStays() bool { return false }
 
 // setLanguage shows code from now on and keeps it. "" follows the system.
 func (s *shell) setLanguage(code string) {
